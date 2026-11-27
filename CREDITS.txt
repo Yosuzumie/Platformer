@@ -1,0 +1,8 @@
+Art: "Pixel Adventure 1" by Pixel Frog
+     https://pixelfrog-assets.itch.io/pixel-adventure-1
+
+Engine: Phaser 4 by Phaser Studio (MIT licence)
+     https://phaser.io
+
+Sounds: Kenney, from "Starter Kit 3D Platformer"
+     https://github.com/KenneyNL/Starter-Kit-3D-Platformer
